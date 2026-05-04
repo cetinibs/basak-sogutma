@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Başak Soğutma | Ataşehir Klima & Soğuk Oda Hizmetleri</title>
+<meta name="description" content="Başak Soğutma - Ataşehir merkezli, İstanbul Anadolu Yakası genelinde soğuk oda kurulumu, klima satış-montaj, bakım ve 7/24 mobil servis hizmetleri." />
+<meta name="keywords" content="ataşehir klima servisi, soğuk oda kurulumu, klima montajı, endüstriyel soğutma, başak soğutma, klima bakımı istanbul" />
+<link rel="canonical" href="https://basaksogutma.com/" />
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--brand:#0284c7;--brand-dark:#0c4a6e;--accent:#06b6d4;--cold:#e0f2fe;--text:#0f172a;--muted:#475569;--bg:#f8fafc;--card:#ffffff}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',Tahoma,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+a{color:var(--brand-dark);text-decoration:none}
+.container{max-width:1180px;margin:0 auto;padding:0 20px}
+header{background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.06);position:sticky;top:0;z-index:50}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-size:24px;font-weight:800;color:var(--brand-dark);letter-spacing:-.5px}
+.logo span{color:var(--accent)}
+.nav-links{display:flex;gap:24px;list-style:none}
+.nav-links a{color:var(--text);font-weight:500}
+.nav-links a:hover{color:var(--brand)}
+.btn{display:inline-block;padding:14px 28px;background:var(--brand);color:#fff!important;border-radius:8px;font-weight:600;transition:.2s;border:none;cursor:pointer}
+.btn:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:#fff!important;border:2px solid #fff}
+.btn-outline:hover{background:#fff;color:var(--brand-dark)!important}
+.hero{background:linear-gradient(135deg,#0c4a6e 0%,#0284c7 60%,#06b6d4 100%);color:#fff;padding:90px 0;text-align:center;position:relative;overflow:hidden}
+.hero::before{content:"❄";position:absolute;top:20px;right:40px;font-size:120px;opacity:.08}
+.hero::after{content:"❄";position:absolute;bottom:30px;left:50px;font-size:80px;opacity:.08}
+.hero h1{font-size:clamp(28px,5vw,52px);font-weight:800;margin-bottom:20px;line-height:1.15}
+.hero p{font-size:clamp(16px,2.2vw,20px);max-width:760px;margin:0 auto 32px;opacity:.95}
+.hero-buttons{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.badges{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-top:32px;font-size:14px;opacity:.9}
+.badge{background:rgba(255,255,255,.15);padding:8px 16px;border-radius:20px;border:1px solid rgba(255,255,255,.25)}
+section{padding:80px 0}
+.section-title{text-align:center;margin-bottom:50px}
+.section-title h2{font-size:clamp(26px,4vw,38px);font-weight:800;margin-bottom:12px}
+.section-title p{color:var(--muted);font-size:18px}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.service{background:var(--card);padding:32px 24px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.05);transition:.25s;border-top:4px solid var(--brand)}
+.service:hover{transform:translateY(-6px);box-shadow:0 12px 24px rgba(0,0,0,.1)}
+.service-icon{font-size:42px;margin-bottom:16px}
+.service h3{font-size:20px;margin-bottom:10px;color:var(--brand-dark)}
+.service p{color:var(--muted);font-size:15px;margin-bottom:14px}
+.service ul{list-style:none;padding:0}
+.service ul li{font-size:14px;color:var(--muted);padding:4px 0;padding-left:22px;position:relative}
+.service ul li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:800}
+.why{background:linear-gradient(135deg,#e0f2fe 0%,#f0f9ff 100%)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-top:30px}
+.why-item{display:flex;gap:14px;align-items:flex-start;padding:20px;background:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.why-icon{font-size:28px;flex-shrink:0}
+.why-item h4{font-size:16px;margin-bottom:4px;color:var(--brand-dark)}
+.why-item p{font-size:14px;color:var(--muted)}
+.regions{background:#fff}
+.region-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.region{background:var(--cold);padding:14px;text-align:center;border-radius:8px;font-weight:500;color:var(--brand-dark);transition:.2s;border:1px solid #bae6fd}
+.region.main{background:var(--brand);color:#fff;font-weight:700}
+.region:hover{background:var(--brand);color:#fff;transform:scale(1.04)}
+.cta{background:linear-gradient(135deg,#06b6d4 0%,#0284c7 100%);color:#fff;text-align:center}
+.cta h2{font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:16px}
+.cta p{font-size:18px;margin-bottom:30px;opacity:.95;max-width:640px;margin-left:auto;margin-right:auto}
+.contact-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:30px;text-align:left}
+.contact-card{background:rgba(255,255,255,.12);backdrop-filter:blur(8px);padding:20px;border-radius:12px;border:1px solid rgba(255,255,255,.2)}
+.contact-card .ic{font-size:24px;margin-bottom:8px}
+.contact-card a{color:#fff!important;font-weight:600;font-size:16px;word-break:break-all}
+footer{background:#0f172a;color:#cbd5e1;padding:50px 0 20px;text-align:center}
+footer .logo{color:#fff;margin-bottom:16px}
+.foot-info{margin-bottom:20px;font-size:15px;line-height:1.8}
+.foot-info a{color:var(--accent);font-weight:600}
+.copyright{padding-top:20px;border-top:1px solid #1e293b;font-size:13px;color:#64748b}
+@media(max-width:640px){.nav-links{display:none}.hero{padding:60px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="container nav">
+<div class="logo">Başak<span> Soğutma</span></div>
+<ul class="nav-links">
+<li><a href="#hizmetler">Hizmetler</a></li>
+<li><a href="#neden-biz">Neden Biz</a></li>
+<li><a href="#bolgeler">Bölgeler</a></li>
+<li><a href="#iletisim">İletişim</a></li>
+<li><a href="https://basaksogutma.com/" target="_blank" rel="noopener">Ana Site</a></li>
+</ul>
+</div>
+</header>
+
+<section class="hero">
+<div class="container">
+<h1>Ataşehir Klima & Soğuk Oda Hizmetleri</h1>
+<p>Soğuk oda kurulumu, klima satış-montaj, bakım ve onarım. İstanbul Anadolu Yakası'nda 7/24 mobil servis ile yanınızdayız.</p>
+<div class="hero-buttons">
+<a href="https://basaksogutma.com/" target="_blank" rel="noopener" class="btn">Detaylı Bilgi</a>
+<a href="tel:+905326760286" class="btn btn-outline">📞 0532 676 02 86</a>
+</div>
+<div class="badges">
+<span class="badge">❄️ Soğuk Oda Uzmanı</span>
+<span class="badge">🔧 7/24 Acil Servis</span>
+<span class="badge">📍 Ataşehir Merkezli</span>
+<span class="badge">⚡ Aynı Gün Servis</span>
+</div>
+</div>
+</section>
+
+<section id="hizmetler">
+<div class="container">
+<div class="section-title">
+<h2>Hizmetlerimiz</h2>
+<p>Soğutma alanında uzman ekibimizle yanınızdayız</p>
+</div>
+<div class="services">
+<div class="service">
+<div class="service-icon">❄️</div>
+<h3>Soğuk Oda Sistemleri</h3>
+<p>Market, restoran, depo ve fabrikalar için profesyonel soğuk oda çözümleri.</p>
+<ul><li>Yeni kurulum</li><li>Periyodik bakım</li><li>Acil tamir</li></ul>
+</div>
+<div class="service">
+<div class="service-icon">🌬️</div>
+<h3>Klima Satış ve Montaj</h3>
+<p>Tüm marka ve model klimaların satışı, profesyonel montajı ve devreye alınması.</p>
+<ul><li>Ücretsiz keşif</li><li>Garantili montaj</li><li>Uygun fiyat</li></ul>
+</div>
+<div class="service">
+<div class="service-icon">🔧</div>
+<h3>Klima Bakım ve Onarım</h3>
+<p>Klimanızın verimli çalışması için düzenli bakım ve arıza onarım hizmetleri.</p>
+<ul><li>7/24 servis</li><li>Hızlı müdahale</li><li>Orijinal yedek parça</li></ul>
+</div>
+<div class="service">
+<div class="service-icon">🚐</div>
+<h3>Mobil Servis</h3>
+<p>İstanbul Anadolu Yakası genelinde mobil servis aracımızla yerinde hizmet.</p>
+<ul><li>Aynı gün servis</li><li>Yerinde teşhis</li><li>Pratik çözümler</li></ul>
+</div>
+<div class="service">
+<div class="service-icon">🏭</div>
+<h3>Endüstriyel Soğutma</h3>
+<p>Chiller, split ticari, kondenser üniteli sistemler ve endüstriyel iklimlendirme projeleri.</p>
+<ul><li>Proje danışmanlığı</li><li>Profesyonel kurulum</li><li>Bakım kontratı</li></ul>
+</div>
+<div class="service">
+<div class="service-icon">⚡</div>
+<h3>Acil Servis Hattı</h3>
+<p>Soğuk oda veya klimanızda arıza mı var? 7/24 acil müdahale ekibimizle anında yanınızdayız.</p>
+<ul><li>Hızlı müdahale</li><li>Şeffaf fiyatlandırma</li><li>Garantili işçilik</li></ul>
+</div>
+</div>
+</div>
+</section>
+
+<section id="neden-biz" class="why">
+<div class="container">
+<div class="section-title">
+<h2>Neden Başak Soğutma?</h2>
+<p>Ataşehir'in güvenilen soğutma firması</p>
+</div>
+<div class="why-grid">
+<div class="why-item"><span class="why-icon">🎯</span><div><h4>Ataşehir Merkezli</h4><p>Anadolu Yakası'nda hızlı ulaşım ve aynı gün servis.</p></div></div>
+<div class="why-item"><span class="why-icon">👨‍🔧</span><div><h4>Uzman Ekip</h4><p>Yıllarca deneyimli teknisyenler ve mühendisler.</p></div></div>
+<div class="why-item"><span class="why-icon">🛡️</span><div><h4>Garantili İşçilik</h4><p>Tüm kurulum ve onarımlarda yazılı garanti.</p></div></div>
+<div class="why-item"><span class="why-icon">💯</span><div><h4>Şeffaf Fiyatlandırma</h4><p>Sürpriz ücret yok, önceden net fiyat teklifi.</p></div></div>
+<div class="why-item"><span class="why-icon">📞</span><div><h4>7/24 Destek</h4><p>Acil durumlarda 7/24 ulaşılabilir servis hattı.</p></div></div>
+<div class="why-item"><span class="why-icon">🔩</span><div><h4>Orijinal Yedek Parça</h4><p>Tüm marka ve modeller için orijinal yedek parça.</p></div></div>
+</div>
+</div>
+</section>
+
+<section id="bolgeler" class="regions">
+<div class="container">
+<div class="section-title">
+<h2>Hizmet Bölgelerimiz</h2>
+<p>İstanbul Anadolu Yakası'nın tamamında mobil servis</p>
+</div>
+<div class="region-grid">
+<div class="region main">Ataşehir ⭐</div>
+<div class="region">Kadıköy</div>
+<div class="region">Maltepe</div>
+<div class="region">Kartal</div>
+<div class="region">Pendik</div>
+<div class="region">Ümraniye</div>
+<div class="region">Üsküdar</div>
+<div class="region">Beykoz</div>
+<div class="region">Çekmeköy</div>
+<div class="region">Sancaktepe</div>
+<div class="region">Sultanbeyli</div>
+<div class="region">Tuzla</div>
+</div>
+</div>
+</section>
+
+<section id="iletisim" class="cta">
+<div class="container">
+<h2>Bize Ulaşın</h2>
+<p>Soğutma ve klima ihtiyaçlarınız için ücretsiz keşif ve teklif almak üzere bize ulaşın. Aynı gün geri dönüş garantisi!</p>
+<div class="hero-buttons">
+<a href="https://basaksogutma.com/" target="_blank" rel="noopener" class="btn" style="background:#fff;color:var(--brand-dark)!important">Web Sitesini Ziyaret Et</a>
+<a href="tel:+905326760286" class="btn btn-outline">📞 Hemen Ara</a>
+</div>
+<div class="contact-info">
+<div class="contact-card">
+<div class="ic">📞</div>
+<div style="opacity:.85;font-size:13px;margin-bottom:4px">Telefon</div>
+<a href="tel:+905326760286">0532 676 02 86</a>
+</div>
+<div class="contact-card">
+<div class="ic">✉️</div>
+<div style="opacity:.85;font-size:13px;margin-bottom:4px">E-posta</div>
+<a href="mailto:basaksogutma1@gmail.com">basaksogutma1@gmail.com</a>
+</div>
+<div class="contact-card">
+<div class="ic">🌐</div>
+<div style="opacity:.85;font-size:13px;margin-bottom:4px">Web Sitesi</div>
+<a href="https://basaksogutma.com/" target="_blank" rel="noopener">basaksogutma.com</a>
+</div>
+<div class="contact-card">
+<div class="ic">📍</div>
+<div style="opacity:.85;font-size:13px;margin-bottom:4px">Hizmet Bölgesi</div>
+<span style="color:#fff;font-weight:600">Ataşehir & Anadolu Yakası</span>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="container">
+<div class="logo">Başak<span> Soğutma</span></div>
+<div class="foot-info">
+<p><strong>Ataşehir Klima & Soğuk Oda Hizmetleri</strong></p>
+<p>📞 <a href="tel:+905326760286">0532 676 02 86</a> &nbsp;|&nbsp; ✉️ <a href="mailto:basaksogutma1@gmail.com">basaksogutma1@gmail.com</a></p>
+<p>🌐 <a href="https://basaksogutma.com/" target="_blank" rel="noopener">basaksogutma.com</a></p>
+</div>
+<div class="copyright">© 2026 Başak Soğutma. Tüm hakları saklıdır. &nbsp;|&nbsp; <a href="https://basaksogutma.com/" target="_blank" rel="noopener" style="color:var(--accent)">Resmi Web Sitesi</a></div>
+</div>
+</footer>
+</body>
+</html>
